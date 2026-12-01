@@ -81,9 +81,6 @@ namespace DATABASEAUTOSCHOOL.Interfaces
             DashboardPanel.Visibility = Visibility.Collapsed;
             SectionPanel.Visibility = Visibility.Visible;
 
-            SectionTitle.Text = title;
-            SectionDescription.Text = description;
-
             CalendarContentPanel.Visibility = Visibility.Collapsed;
             StudentsContentPanel.Visibility = Visibility.Collapsed;
             ProfileContentPanel.Visibility = Visibility.Collapsed;

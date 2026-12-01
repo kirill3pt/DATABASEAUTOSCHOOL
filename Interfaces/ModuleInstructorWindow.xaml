@@ -464,24 +464,6 @@
                             <RowDefinition Height="*"/>
                         </Grid.RowDefinitions>
 
-                        <!-- Общий заголовок раздела -->
-                        <StackPanel Grid.Row="0"
-                    Margin="0,0,0,20">
-
-                            <TextBlock x:Name="SectionTitle"
-                       Text="Раздел"
-                       FontSize="26"
-                       FontWeight="SemiBold"
-                       Foreground="{DynamicResource TextColor}"/>
-
-                            <TextBlock x:Name="SectionDescription"
-                       Text="Описание раздела"
-                       FontSize="13"
-                       Foreground="{DynamicResource SecondaryTextColor}"
-                       Margin="0,5,0,0"
-                       TextWrapping="Wrap"/>
-                        </StackPanel>
-
                         <!-- Содержимое разделов -->
                         <Grid Grid.Row="1">
 

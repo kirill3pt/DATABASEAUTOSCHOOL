@@ -751,54 +751,66 @@
                     </Grid.RowDefinitions>
 
 
+
                     <!-- Заголовок и действия -->
-                    <Grid Grid.Row="0"
-                          Margin="0,0,0,20">
+                    <Grid Grid.Row="0" Margin="0,0,0,20">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
 
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*"/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
 
-                        <StackPanel>
+                        <!-- Заголовок и описание -->
+                        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
 
                             <TextBlock Text="Автомобили"
-                                       FontSize="26"
-                                       FontWeight="SemiBold"
-                                       Foreground="{DynamicResource TextColor}"/>
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Foreground="{DynamicResource TextColor}"/>
 
                             <TextBlock Text="Управление автопарком автошколы"
-                                       FontSize="13"
-                                       Foreground="{DynamicResource SecondaryTextColor}"
-                                       Margin="0,5,0,0"/>
-
-                            <TextBlock Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
-                                       FontSize="11"
-                                       Foreground="{DynamicResource SecondaryTextColor}"
-                                       Margin="0,7,0,0"/>
+                   FontSize="13"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,5,0,15"/>
 
                         </StackPanel>
 
+                        <!-- Подсказка -->
+                        <TextBlock Grid.Row="1"
+               Grid.Column="0"
+               Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+               FontSize="11"
+               Foreground="{DynamicResource SecondaryTextColor}"
+               VerticalAlignment="Center"/>
 
-                        <StackPanel Grid.Column="1"
-                                    Orientation="Horizontal"
-                                    VerticalAlignment="Center">
+                        <!-- Кнопки действий -->
+                        <StackPanel Grid.Row="1"
+                Grid.Column="1"
+                Orientation="Horizontal"
+                VerticalAlignment="Center">
 
                             <Button Content="+ Добавить"
-                                    Style="{StaticResource AdminActionButtonStyle}"
-                                    Click="AddCar_Click"
-                                    Margin="0,0,8,0"/>
+                Style="{StaticResource AdminActionButtonStyle}"
+                Click="AddCar_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Удалить"
-                                    Style="{StaticResource DeleteActionButtonStyle}"
-                                    Click="DeleteCars_Click"
-                                    Margin="0,0,8,0"/>
+                Style="{StaticResource DeleteActionButtonStyle}"
+                Click="DeleteCars_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Обновить"
-                                    Style="{StaticResource LightActionButtonStyle}"
-                                    Click="RefreshCars_Click"/>
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="RefreshCars_Click"
+                Margin="0,0,8,0"/>
 
                         </StackPanel>
+
                     </Grid>
 
 
@@ -855,67 +867,83 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
+
                     <!-- Заголовок, поиск и действия -->
-                    <Grid Grid.Row="0"
-          Margin="0,0,0,20">
+                    <Grid Grid.Row="0" Margin="0,0,0,16">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
 
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*"/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
 
-                        <StackPanel>
+                        <!-- Заголовок и описание -->
+                        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
 
                             <TextBlock Text="Ученики"
-                       FontSize="26"
-                       FontWeight="SemiBold"
-                       Foreground="{DynamicResource TextColor}"/>
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Foreground="{DynamicResource TextColor}"/>
 
                             <TextBlock Text="Управление данными учеников автошколы"
-                       FontSize="13"
-                       Foreground="{DynamicResource SecondaryTextColor}"
-                       Margin="0,5,0,15"/>
-
-                            <TextBox x:Name="StudentSearchBox"
-                     Width="280"
-                     Height="38"
-                     HorizontalAlignment="Left"
-                     VerticalContentAlignment="Center"
-                     Padding="10,0"
-                     FontSize="13"
-                     TextChanged="StudentSearchBox_TextChanged"
-                     ToolTip="Поиск по ФИО или телефону"/>
+                   FontSize="13"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,5,0,15"/>
+                            <TextBlock Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+                   FontSize="11"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,7,0,15"/>
                         </StackPanel>
 
-                        <StackPanel Grid.Column="1"
-                    Orientation="Horizontal"
-                    VerticalAlignment="Center">
+                        <!-- Строка поиска -->
+                        <TextBox x:Name="StudentSearchBox"
+             Grid.Row="1"
+             Grid.Column="0"
+             Height="42"
+             VerticalContentAlignment="Center"
+             Padding="12,0"
+             FontSize="14"
+             Background="{DynamicResource InputBackgroundColor}"
+             Foreground="{DynamicResource TextColor}"
+             BorderBrush="{DynamicResource BorderColor}"
+             TextChanged="StudentSearchBox_TextChanged"
+             ToolTip="Поиск по ФИО или телефону"
+             Margin="0,0,12,0"/>
 
-                            <Button Content="+ Добавить"
-                    Style="{StaticResource AdminActionButtonStyle}"
-                    Click="AddStudent_Click"
-                    Margin="0,0,8,0"/>
+                        <!-- Кнопки действий -->
+                        <StackPanel Grid.Row="1"
+                Grid.Column="1"
+                Orientation="Horizontal"
+                VerticalAlignment="Center">
 
-                            <Button Content="Изменить"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="EditStudent_Click"
-                    Margin="0,0,8,0"/>
+                            <Button Content="Добавить"
+                Style="{StaticResource AdminActionButtonStyle}"
+                Click="AddStudent_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Платежи ученика"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="StudentPayments_Click"
-                    Margin="0,0,8,0"/>
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="StudentPayments_Click"
+                Margin="0,0,8,0"/>
+
                             <Button Content="Удалить"
-                    Style="{StaticResource DeleteActionButtonStyle}"
-                    Click="DeleteStudents_Click"
-                    Margin="0,0,8,0"/>
+                Style="{StaticResource DeleteActionButtonStyle}"
+                Click="DeleteStudents_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Обновить"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="RefreshStudents_Click"/>
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="RefreshStudents_Click"/>
 
                         </StackPanel>
+
                     </Grid>
+
+
 
                     <!-- Таблица учеников -->
                     <Border Grid.Row="1"
@@ -1526,64 +1554,78 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
+
                     <!-- Заголовок и действия -->
-                    <Grid Grid.Row="0"
-          Margin="0,0,0,20">
+                    <Grid Grid.Row="0" Margin="0,0,0,20">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
 
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*"/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
 
-                        <StackPanel>
+                        <!-- Заголовок и описание -->
+                        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
 
                             <TextBlock Text="Учебные группы"
-                       FontSize="26"
-                       FontWeight="SemiBold"
-                       Foreground="{DynamicResource TextColor}"/>
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Foreground="{DynamicResource TextColor}"/>
 
                             <TextBlock Text="Управление учебными группами автошколы"
-                       FontSize="13"
-                       Foreground="{DynamicResource SecondaryTextColor}"
-                       Margin="0,5,0,15"/>
-
-                            <TextBox x:Name="GroupSearchBox"
-                     Width="280"
-                     Height="38"
-                     HorizontalAlignment="Left"
-                     VerticalContentAlignment="Center"
-                     Padding="10,0"
-                     FontSize="13"
-                     TextChanged="GroupSearchBox_TextChanged"
-                     ToolTip="Поиск по названию группы"/>
-
+                   FontSize="13"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,5,0,15"/>
+                            <!-- Подсказка -->
+                            <TextBlock Grid.Row="1"
+               Grid.Column="0"
+               Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+               FontSize="11"
+               Foreground="{DynamicResource SecondaryTextColor}"
+               VerticalAlignment="Center"
+               Margin="0,7,0,8"/>
                         </StackPanel>
 
-                        <StackPanel Grid.Column="1"
-                    Orientation="Horizontal"
-                    VerticalAlignment="Center">
+                        <!-- Строка поиска -->
+                        <TextBox x:Name="GroupSearchBox"
+             Grid.Row="1"
+             Grid.Column="0"
+             Height="38"
+             VerticalContentAlignment="Center"
+             Padding="10,0"
+             FontSize="13"
+             TextChanged="GroupSearchBox_TextChanged"
+             ToolTip="Поиск по названию группы"
+             Margin="0,0,12,0"/>
 
-                            <Button Content="+ Добавить"
-                    Style="{StaticResource AdminActionButtonStyle}"
-                    Click="AddGroup_Click"
-                    Margin="0,0,8,0"/>
+                        <!-- Кнопки действий -->
+                        <StackPanel Grid.Row="1"
+                Grid.Column="1"
+                Orientation="Horizontal"
+                VerticalAlignment="Center">
 
-                            <Button Content="Изменить"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="EditGroup_Click"
-                    Margin="0,0,8,0"/>
+                            <Button Content="Добавить"
+                Style="{StaticResource AdminActionButtonStyle}"
+                Click="AddGroup_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Удалить"
-                    Style="{StaticResource DeleteActionButtonStyle}"
-                    Click="DeleteGroup_Click"
-                    Margin="0,0,8,0"/>
+                Style="{StaticResource DeleteActionButtonStyle}"
+                Click="DeleteGroup_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Обновить"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="RefreshGroups_Click"/>
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="RefreshGroups_Click"/>
 
                         </StackPanel>
+
                     </Grid>
+
 
                     <!-- Таблица групп -->
                     <Border Grid.Row="1"
@@ -1636,76 +1678,89 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
+
                     <!-- Заголовок, поиск и действия -->
-                    <Grid Grid.Row="0"
-          Margin="0,0,0,20">
+                    <Grid Grid.Row="0" Margin="0,0,0,20">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
 
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*"/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
 
-                        <StackPanel>
+                        <!-- Заголовок и описание -->
+                        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
 
                             <TextBlock Text="Платежи"
-                       FontSize="26"
-                       FontWeight="SemiBold"
-                       Foreground="{DynamicResource TextColor}"/>
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Foreground="{DynamicResource TextColor}"/>
 
                             <TextBlock Text="Учёт платежей и оплат учеников автошколы"
-                       FontSize="13"
-                       Foreground="{DynamicResource SecondaryTextColor}"
-                       Margin="0,5,0,15"/>
+                   FontSize="13"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,5,0,0"/>
 
-                            <TextBox x:Name="PaymentSearchBox"
-                     Width="280"
-                     Height="38"
-                     HorizontalAlignment="Left"
-                     VerticalContentAlignment="Center"
-                     Padding="10,0"
-                     FontSize="13"
-                     TextChanged="PaymentSearchBox_TextChanged"
-                     ToolTip="Поиск по ФИО ученика"/>
+                            <TextBlock Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+                   FontSize="11"
+                   Foreground="{DynamicResource SecondaryTextColor}"
+                   Margin="0,7,0,15"/>
 
                         </StackPanel>
 
-                        <StackPanel Grid.Column="1"
-                    Orientation="Horizontal"
-                    VerticalAlignment="Center">
+                        <!-- Строка поиска -->
+                        <TextBox x:Name="PaymentSearchBox"
+             Grid.Row="1"
+             Grid.Column="0"
+             Height="38"
+             VerticalContentAlignment="Center"
+             Padding="10,0"
+             FontSize="13"
+             TextChanged="PaymentSearchBox_TextChanged"
+             ToolTip="Поиск по ФИО ученика"
+             Margin="0,0,12,0"/>
+
+                        <!-- Кнопки действий -->
+                        <StackPanel Grid.Row="1"
+                Grid.Column="1"
+                Orientation="Horizontal"
+                VerticalAlignment="Center">
 
                             <Button Content="+ Добавить"
-                    Style="{StaticResource AdminActionButtonStyle}"
-                    Click="AddPayment_Click"
-                    Margin="0,0,8,0"/>
-
+                Style="{StaticResource AdminActionButtonStyle}"
+                Click="AddPayment_Click"
+                Margin="0,0,8,0"/>
 
                             <Button x:Name="EditPaymentButton"
-        Content="Изменить статус"
-        Style="{StaticResource LightActionButtonStyle}"
-        Click="EditPayment_Click"
-        Margin="0,0,8,0">
-
+                Content="Изменить статус"
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="EditPayment_Click"
+                Margin="0,0,8,0">
 
                                 <Button.ContextMenu>
                                     <ContextMenu Width="190"
-             Background="#FAF9F6"
-             BorderBrush="#E2E0D8"
-             BorderThickness="1"
-             Padding="5"
-             HasDropShadow="True"
-             SnapsToDevicePixels="True">
+                             Background="#FAF9F6"
+                             BorderBrush="#E2E0D8"
+                             BorderThickness="1"
+                             Padding="5"
+                             HasDropShadow="True"
+                             SnapsToDevicePixels="True">
 
                                         <ContextMenu.Template>
                                             <ControlTemplate TargetType="{x:Type ContextMenu}">
                                                 <Border Background="#FAF9F6"
-                    BorderBrush="#E2E0D8"
-                    BorderThickness="1"
-                    CornerRadius="8"
-                    Padding="5"
-                    SnapsToDevicePixels="True">
+                                    BorderBrush="#E2E0D8"
+                                    BorderThickness="1"
+                                    CornerRadius="8"
+                                    Padding="5"
+                                    SnapsToDevicePixels="True">
 
                                                     <StackPanel IsItemsHost="True"
-                            KeyboardNavigation.DirectionalNavigation="Cycle"/>
+                                            KeyboardNavigation.DirectionalNavigation="Cycle"/>
                                                 </Border>
                                             </ControlTemplate>
                                         </ContextMenu.Template>
@@ -1715,33 +1770,34 @@
                                         </ContextMenu.Resources>
 
                                         <MenuItem Header="Оплачен"
-              Tag="Оплачен"
-              Click="PaymentStatusMenuItem_Click"/>
+                              Tag="Оплачен"
+                              Click="PaymentStatusMenuItem_Click"/>
 
                                         <MenuItem Header="Ожидает оплаты"
-              Tag="Ожидает оплаты"
-              Click="PaymentStatusMenuItem_Click"/>
+                              Tag="Ожидает оплаты"
+                              Click="PaymentStatusMenuItem_Click"/>
 
                                         <MenuItem Header="Отменён"
-              Tag="Отменён"
-              Click="PaymentStatusMenuItem_Click"/>
+                              Tag="Отменён"
+                              Click="PaymentStatusMenuItem_Click"/>
 
                                     </ContextMenu>
                                 </Button.ContextMenu>
 
                             </Button>
 
-
                             <Button Content="Удалить"
-                    Style="{StaticResource DeleteActionButtonStyle}"
-                    Click="DeletePayments_Click"
-                    Margin="0,0,8,0"/>
+                Style="{StaticResource DeleteActionButtonStyle}"
+                Click="DeletePayments_Click"
+                Margin="0,0,8,0"/>
 
                             <Button Content="Обновить"
-                    Style="{StaticResource LightActionButtonStyle}"
-                    Click="RefreshPayments_Click"/>
+                Style="{StaticResource LightActionButtonStyle}"
+                Click="RefreshPayments_Click"
+                Margin="0,0,8,0"/>
 
                         </StackPanel>
+
                     </Grid>
 
                     <!-- Таблица платежей -->
@@ -1887,7 +1943,16 @@
                    FontSize="14"
                    Foreground="{DynamicResource SecondaryTextColor}"
                    Margin="0,7,0,0"/>
+                                                <!-- Подсказка -->
+                        <TextBlock Grid.Row="1"
+               Grid.Column="0"
+               Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+               FontSize="11"
+               Foreground="{DynamicResource SecondaryTextColor}"
+               VerticalAlignment="Center"
+               Margin="0,7,0,0"/>
                     </StackPanel>
+                    
 
                     <!-- Поиск и основные действия -->
                     <Grid Grid.Row="1" Margin="0,0,0,16">
@@ -2041,7 +2106,14 @@
                    FontSize="14"
                    Foreground="{DynamicResource SecondaryTextColor}"
                    Margin="0,7,0,0"/>
-
+                        <!-- Подсказка -->
+                        <TextBlock Grid.Row="1"
+               Grid.Column="0"
+               Text="Для множественного удаления зажмите CTRL и выберите нужные записи"
+               FontSize="11"
+               Foreground="{DynamicResource SecondaryTextColor}"
+               VerticalAlignment="Center"
+               Margin="0,7,0,0"/>
                     </StackPanel>
 
                     <!-- Поиск и действия -->
