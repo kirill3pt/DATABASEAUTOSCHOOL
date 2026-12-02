@@ -42,12 +42,6 @@
                             Click="Logout_Click">
 
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="↪"
-                                       Width="25"
-                                       FontSize="17"
-                                       Foreground="#D99B8F"
-                                       VerticalAlignment="Center"/>
-
                             <TextBlock Text="Выйти"
                                        Foreground="#D99B8F"
                                        VerticalAlignment="Center"/>
@@ -170,11 +164,6 @@
                             <StackPanel Grid.Column="0"
                                         VerticalAlignment="Center">
 
-                                <TextBlock Text="ГЛАВНАЯ / ОБЗОР"
-                                           FontSize="10"
-                                           FontWeight="Bold"
-                                           Foreground="{DynamicResource SecondaryTextColor}"/>
-
                                 <TextBlock Text="Рабочая панель"
                                            FontSize="28"
                                            FontWeight="SemiBold"
@@ -188,28 +177,6 @@
                             </StackPanel>
 
                             <!-- Статус инструктора -->
-                            <Border Grid.Column="1"
-                                    Background="{DynamicResource SurfaceColor}"
-                                    BorderBrush="{DynamicResource BorderColor}"
-                                    BorderThickness="1"
-                                    CornerRadius="6"
-                                    Padding="15,9"
-                                    VerticalAlignment="Center">
-
-                                <StackPanel Orientation="Horizontal">
-
-                                    <Ellipse Width="8"
-                                             Height="8"
-                                             Fill="#7E9B7B"
-                                             VerticalAlignment="Center"
-                                             Margin="0,0,9,0"/>
-
-                                    <TextBlock Text="Инструктор"
-                                               Foreground="{DynamicResource TextColor}"
-                                               FontSize="12"
-                                               FontWeight="SemiBold"/>
-                                </StackPanel>
-                            </Border>
                         </Grid>
 
                         <!-- Статистика -->
@@ -233,7 +200,7 @@
 
                                 <StackPanel>
 
-                                    <TextBlock Text="01 / УЧЕНИКИ"
+                                    <TextBlock Text="УЧЕНИКИ"
                                                FontSize="10"
                                                FontWeight="Bold"
                                                Foreground="{DynamicResource SecondaryTextColor}"/>
@@ -261,7 +228,7 @@
 
                                 <StackPanel>
 
-                                    <TextBlock Text="02 / ЗАНЯТИЯ"
+                                    <TextBlock Text="ЗАНЯТИЯ"
                                                FontSize="10"
                                                FontWeight="Bold"
                                                Foreground="{DynamicResource SecondaryTextColor}"/>
@@ -317,7 +284,7 @@
                                             Background="{DynamicResource MutedSurfaceColor}"
                                             CornerRadius="10">
 
-                                        <TextBlock Text="01"
+                                        <TextBlock Text="1"
                                                    FontSize="15"
                                                    FontWeight="SemiBold"
                                                    Foreground="{DynamicResource TextColor}"
@@ -339,12 +306,6 @@
                                                    Foreground="{DynamicResource SecondaryTextColor}"
                                                    Margin="0,5,0,0"/>
                                     </StackPanel>
-
-                                    <TextBlock Grid.Column="2"
-                                               Text="→"
-                                               FontSize="20"
-                                               Foreground="{DynamicResource SecondaryTextColor}"
-                                               VerticalAlignment="Center"/>
                                 </Grid>
                             </Button>
 
@@ -365,7 +326,7 @@
                                             Background="{DynamicResource MutedSurfaceColor}"
                                             CornerRadius="10">
 
-                                        <TextBlock Text="02"
+                                        <TextBlock Text="2"
                                                    FontSize="15"
                                                    FontWeight="SemiBold"
                                                    Foreground="{DynamicResource TextColor}"
@@ -387,12 +348,6 @@
                                                    Foreground="{DynamicResource SecondaryTextColor}"
                                                    Margin="0,5,0,0"/>
                                     </StackPanel>
-
-                                    <TextBlock Grid.Column="2"
-                                               Text="→"
-                                               FontSize="20"
-                                               Foreground="{DynamicResource SecondaryTextColor}"
-                                               VerticalAlignment="Center"/>
                                 </Grid>
                             </Button>
 
@@ -413,7 +368,7 @@
                                             Background="{DynamicResource MutedSurfaceColor}"
                                             CornerRadius="10">
 
-                                        <TextBlock Text="03"
+                                        <TextBlock Text="3"
                                                    FontSize="15"
                                                    FontWeight="SemiBold"
                                                    Foreground="{DynamicResource TextColor}"
@@ -435,12 +390,6 @@
                                                    Foreground="{DynamicResource SecondaryTextColor}"
                                                    Margin="0,5,0,0"/>
                                     </StackPanel>
-
-                                    <TextBlock Grid.Column="2"
-                                               Text="→"
-                                               FontSize="20"
-                                               Foreground="{DynamicResource SecondaryTextColor}"
-                                               VerticalAlignment="Center"/>
                                 </Grid>
                             </Button>
 
