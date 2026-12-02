@@ -34,17 +34,7 @@
                 </Grid.ColumnDefinitions>
                 <StackPanel Grid.Column="1"
                             VerticalAlignment="Center"
-                            Margin="12,0,0,0">
-                    <TextBlock Text="АВТОШКОЛА"
-                            FontSize="15"
-                            FontWeight="Bold"
-                            Foreground="#F3F1EB"/>
-                    <TextBlock Text="ИНФОРМАЦИОННАЯ СИСТЕМА"
-                            FontSize="9"
-                            FontWeight="SemiBold"
-                            Foreground="#A8B5A5"
-                            Margin="0,3,0,0"/>
-                </StackPanel>
+                            Margin="12,0,0,0"/>
             </Grid>
 
             <StackPanel Grid.Row="1"
@@ -68,12 +58,6 @@
                         Background="#53605A"
                         Margin="0,30,0,25"/>
 
-                <TextBlock Text="ЕДИНАЯ СИСТЕМА УПРАВЛЕНИЯ"
-                           FontSize="10"
-                           FontWeight="Bold"
-                           Foreground="#A8B5A5"
-                           Margin="0,0,0,15"/>
-
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*"/>
@@ -96,22 +80,11 @@
                 </Grid.ColumnDefinitions>
 
                 <StackPanel>
-                    <TextBlock Text="БЕРЕЖЕЦКИЙ К.Т."
+                    <TextBlock Text="БЕРЕЖЕЦКИЙ К.Т. ФТФ / ИВТ-2 "
                                FontSize="10"
                                FontWeight="Bold"
                                Foreground="#F3F1EB"/>
-                    <TextBlock Text="ФТФ / ИВТ-2"
-                               FontSize="9"
-                               Foreground="#A8B5A5"
-                               Margin="0,4,0,0"/>
                 </StackPanel>
-
-                <TextBlock Grid.Column="1"
-                           Text="2026"
-                           FontSize="11"
-                           FontWeight="SemiBold"
-                           Foreground="#A8B5A5"
-                           VerticalAlignment="Center"/>
             </Grid>
         </Grid>
 
@@ -130,12 +103,6 @@
                     <ColumnDefinition Width="*"/>
                     <ColumnDefinition Width="Auto"/>
                 </Grid.ColumnDefinitions>
-
-                <TextBlock Text="ЛИЧНЫЙ КАБИНЕТ"
-                           FontSize="10"
-                           FontWeight="Bold"
-                           Foreground="{DynamicResource SecondaryTextColor}"
-                           VerticalAlignment="Center"/>
             </Grid>
 
             <StackPanel Grid.Row="1"
@@ -218,7 +185,7 @@
                         FontWeight="SemiBold"
                         Style="{StaticResource SecondaryButtonStyle}"
                         Click="RegisterButton_Click"
-                        Cursor="Hand"/>
+                        Cursor="Hand" FontFamily="Webdings"/>
             </StackPanel>
         </Grid>
     </Grid>
