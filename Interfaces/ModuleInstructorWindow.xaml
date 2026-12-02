@@ -42,12 +42,6 @@
                             Click="Logout_Click">
 
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="↪"
-                                       Width="25"
-                                       FontSize="17"
-                                       Foreground="#D99B8F"
-                                       VerticalAlignment="Center"/>
-
                             <TextBlock Text="Выйти"
                                        Foreground="#D99B8F"
                                        VerticalAlignment="Center"/>
