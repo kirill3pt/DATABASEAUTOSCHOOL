@@ -771,22 +771,27 @@
 
                                 <DataGridTextColumn Header="ID"
                                                     Binding="{Binding [ID]}"
+                                                    SortMemberPath="ID"
                                                     Width="70"/>
 
                                 <DataGridTextColumn Header="Марка автомобиля"
                                                     Binding="{Binding [Марка]}"
+                                                    SortMemberPath="Марка автомобиля"
                                                     Width="1.1*"/>
 
                                 <DataGridTextColumn Header="Модель"
                                                     Binding="{Binding [Модель]}"
+                                                    SortMemberPath="Модель"
                                                     Width="1.1*"/>
 
                                 <DataGridTextColumn Header="Государственный номер"
                                                     Binding="{Binding [Гос. номер]}"
+                                                    SortMemberPath="Государственный номер"
                                                     Width="1.4*"/>
 
                                 <DataGridTextColumn Header="Год выпуска"
                                                     Binding="{Binding [Год выпуска]}"
+                                                    SortMemberPath="Год выпуска"
                                                     Width="120"/>
 
                             </DataGrid.Columns>
@@ -902,30 +907,37 @@
 
                                 <DataGridTextColumn Header="ID"
                                     Binding="{Binding [ID]}"
+                                    SortMemberPath="ID"
                                     Width="60"/>
 
                                 <DataGridTextColumn Header="Фамилия"
                                     Binding="{Binding [Фамилия]}"
+                                    SortMemberPath="Фамилия"
                                     Width="1.2*"/>
 
                                 <DataGridTextColumn Header="Имя"
                                     Binding="{Binding [Имя]}"
+                                    SortMemberPath="Имя"
                                     Width="1.1*"/>
 
                                 <DataGridTextColumn Header="Отчество"
                                     Binding="{Binding [Отчество]}"
+                                    SortMemberPath="Отчество"
                                     Width="1.2*"/>
 
                                 <DataGridTextColumn Header="Телефон"
                                     Binding="{Binding [Телефон]}"
+                                    SortMemberPath="Телефон"
                                     Width="1.3*"/>
 
                                 <DataGridTextColumn Header="Статус"
                                     Binding="{Binding [Статус]}"
+                                    SortMemberPath="Статус"
                                     Width="1.1*"/>
 
                                 <DataGridTextColumn Header="Группа"
                                     Binding="{Binding [Группа]}"
+                                    SortMemberPath="Группа"
                                     Width="1.2*"/>
 
                             </DataGrid.Columns>
@@ -1175,7 +1187,7 @@
                                     <TextBlock Text="Выберите учебную группу, чтобы подготовить список учеников к экзамену."
                            FontSize="12"
                            Foreground="{DynamicResource SecondaryTextColor}"
-                           Margin="0,6,0,14"/>
+                           Margin="0,6,0,7"/>
 
                                     <TextBlock Text="УЧЕБНАЯ ГРУППА"
                            FontSize="11"
@@ -1584,19 +1596,24 @@
 
                                 <DataGridTextColumn Header="ID"
                                     Binding="{Binding [ID]}"
+                                    SortMemberPath="ID"
                                     Width="80"/>
                                 <DataGridTextColumn Header="Название группы"
                                     Binding="{Binding [Название группы]}"
+                                    SortMemberPath="Название группы"
                                     Width="2*"/>
                                 <DataGridTextColumn Header="Количество учеников"
                                     Binding="{Binding [Количество учеников]}"
+                                    SortMemberPath="Количество учеников"
                                     Width="1.2*"/>
                                 <DataGridTextColumn Header="Дата начала"
                                     Binding="{Binding [Дата начала], StringFormat={}{0:dd.MM.yyyy}}"
+                                    SortMemberPath="Дата начала"
                                     Width="1.3*"/>
 
                                 <DataGridTextColumn Header="Дата окончания"
                                     Binding="{Binding [Дата окончания], StringFormat={}{0:dd.MM.yyyy}}"
+                                    SortMemberPath="Дата окончания"
                                     Width="1.3*"/>
 
                             </DataGrid.Columns>
@@ -1757,30 +1774,37 @@
 
                                 <DataGridTextColumn Header="ID"
                                     Binding="{Binding [ID]}"
+                                    SortMemberPath="ID"
                                     Width="70"/>
 
                                 <DataGridTextColumn Header="Ученик"
                                     Binding="{Binding [Ученик]}"
+                                    SortMemberPath="Фамилия"
                                     Width="2*"/>
 
                                 <DataGridTextColumn Header="Сумма"
                                     Binding="{Binding [Сумма], StringFormat={}{0:N2} ₽}"
+                                    SortMemberPath="Сумма"
                                     Width="1.2*"/>
 
                                 <DataGridTextColumn Header="Дата платежа"
                                     Binding="{Binding [Дата платежа], StringFormat={}{0:dd.MM.yyyy}}"
+                                    SortMemberPath="Дата платежа"
                                     Width="1.4*"/>
 
                                 <DataGridTextColumn Header="Статус"
                                     Binding="{Binding [Статус]}"
+                                    SortMemberPath="Статус"
                                     Width="1.2*"/>
 
                                 <DataGridTextColumn Header="Телефон"
                                     Binding="{Binding [Телефон]}"
+                                    SortMemberPath="Телефон"    
                                     Width="1.3*"/>
 
                                 <DataGridTextColumn Header="Группа"
                                     Binding="{Binding [Группа]}"
+                                    SortMemberPath="Группа"
                                     Width="1.3*"/>
                             </DataGrid.Columns>
                         </DataGrid>
@@ -1983,43 +2007,55 @@
                     </Border>
 
                     <!-- Таблица инструкторов -->
-                    <DataGrid x:Name="InstructorsDataGrid"
-                            Grid.Row="3"
-                            Style="{StaticResource ModernDataGridStyle}"
-                            SelectionMode="Extended"
-                            CanUserSortColumns="True"
-                            CanUserReorderColumns="True">
+                    <Border Grid.Row="3"
+        Background="{DynamicResource SurfaceColor}"
+        CornerRadius="8"
+        BorderBrush="{DynamicResource BorderColor}"
+        BorderThickness="1"
+        Padding="10">
 
-                        <DataGrid.Columns>
+                        <DataGrid x:Name="InstructorsDataGrid"
+              Style="{StaticResource ModernDataGridStyle}"
+              SelectionMode="Extended"
+              CanUserSortColumns="True"
+              CanUserReorderColumns="True">
 
-                            <DataGridTextColumn Header="ID"
+                            <DataGrid.Columns>
+
+                                <DataGridTextColumn Header="ID"
                                 Binding="{Binding [ID]}"
+                                SortMemberPath="ID"                
                                 Width="60"/>
 
-                            <DataGridTextColumn Header="Фамилия"
+                                <DataGridTextColumn Header="Фамилия"
                                 Binding="{Binding [Фамилия]}"
+                                SortMemberPath="Фамилия"                
                                 Width="1.2*"/>
 
-                            <DataGridTextColumn Header="Имя"
+                                <DataGridTextColumn Header="Имя"
                                 Binding="{Binding [Имя]}"
+                                SortMemberPath="Имя"
                                 Width="1.2*"/>
 
-                            <DataGridTextColumn Header="Отчество"
+                                <DataGridTextColumn Header="Отчество"
                                 Binding="{Binding [Отчество]}"
+                                SortMemberPath="Отчество"
                                 Width="1.2*"/>
 
-                            <DataGridTextColumn Header="Телефон"
+                                <DataGridTextColumn Header="Телефон"
                                 Binding="{Binding [Телефон]}"
+                                SortMemberPath="Телефон"                
                                 Width="1.2*"/>
 
-                            <DataGridTextColumn Header="Регистрация"
+                                <DataGridTextColumn Header="Регистрация"
                                 Binding="{Binding [Регистрация]}"
+                                SortMemberPath="Регистрация"
                                 Width="1.3*"/>
 
-                        </DataGrid.Columns>
+                            </DataGrid.Columns>
 
-                    </DataGrid>
-
+                        </DataGrid>
+                    </Border>
                 </Grid>
                 
                 <Grid x:Name="LessonsPanel" Visibility="Collapsed">
@@ -2098,54 +2134,60 @@
                     </Grid>
 
                     <!-- Таблица занятий -->
+                    <Border Grid.Row="2"
+        Background="{DynamicResource SurfaceColor}"
+        CornerRadius="8"
+        BorderBrush="{DynamicResource BorderColor}"
+        BorderThickness="1"
+        Padding="10">
 
-                    <DataGrid x:Name="LessonsDataGrid"
+                        <DataGrid x:Name="LessonsDataGrid"
           Grid.Row="2"
           Style="{StaticResource ModernDataGridStyle}"
           SelectionMode="Extended"
           CanUserSortColumns="True"
           CanUserReorderColumns="True">
 
-                        <DataGrid.Columns>
+                            <DataGrid.Columns>
 
-                            <DataGridTextColumn Header="ID"
+                                <DataGridTextColumn Header="ID"
                             Binding="{Binding [ID]}"
                             SortMemberPath="ID"
                             Width="55"/>
 
-                            <DataGridTextColumn Header="Дата"
+                                <DataGridTextColumn Header="Дата"
                             Binding="{Binding [Дата], StringFormat={}{0:dd.MM.yyyy}}"
                             SortMemberPath="Дата"
                             Width="100"/>
 
-                            <DataGridTextColumn Header="Время"
+                                <DataGridTextColumn Header="Время"
                             Binding="{Binding [Время]}"
                             SortMemberPath="Время"
                             Width="75"/>
 
-                            <DataGridTextColumn Header="Ученик"
+                                <DataGridTextColumn Header="Ученик"
                             Binding="{Binding [Ученик]}"
                             SortMemberPath="Ученик"
                             Width="1.0*"/>
 
-                            <DataGridTextColumn Header="Инструктор"
+                                <DataGridTextColumn Header="Инструктор"
                             Binding="{Binding [Инструктор]}"
                             SortMemberPath="Инструктор"
                             Width="1.0*"/>
 
-                            <DataGridTextColumn Header="Автомобиль"
+                                <DataGridTextColumn Header="Автомобиль"
                             Binding="{Binding [Автомобиль]}"
                             SortMemberPath="Автомобиль"
                             Width="1.3*"/>
 
-                            <DataGridTextColumn Header="Статус"
+                                <DataGridTextColumn Header="Статус"
                             Binding="{Binding [Статус]}"
                             SortMemberPath="Статус"
                             Width="130"/>
 
-                        </DataGrid.Columns>
-                    </DataGrid>
-
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
                 </Grid>
             </Grid>
         </Grid>

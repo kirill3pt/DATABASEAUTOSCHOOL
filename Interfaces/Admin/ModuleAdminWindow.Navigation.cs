@@ -84,6 +84,9 @@ namespace DATABASEAUTOSCHOOL.Interfaces
             SetActiveButton(DashboardButton);
             HideAllPanels();
 
+            LoadStudentsCount();
+            LoadInstructorsCount();
+            LoadLessonsCount();
             DashboardPanel.Visibility = Visibility.Visible;
         }
 

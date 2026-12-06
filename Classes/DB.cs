@@ -7,7 +7,7 @@ namespace DATABASEAUTOSCHOOL.Classes
     {
         private static readonly string connectionString =
             @"Data Source=.\SQLEXPRESS;
-              Initial Catalog=DrivingSchoolDB;
+              Initial Catalog=DrivingSchoolTESTRELEASE;
               Integrated Security=True;
               TrustServerCertificate=True;";
 

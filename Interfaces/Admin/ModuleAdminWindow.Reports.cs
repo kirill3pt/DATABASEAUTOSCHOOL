@@ -491,39 +491,6 @@ namespace DATABASEAUTOSCHOOL.Interfaces
             return new SolidColorBrush(
                 (Color)ColorConverter.ConvertFromString(color));
         }
-
-        private void OpenStudentsReport_Click(
-            object sender,
-            RoutedEventArgs e)
-        {
-            MessageBox.Show(
-                "Отчёт по ученикам будет подключён на следующем этапе.",
-                "Отчёты",
-                MessageBoxButton.OK,
-                MessageBoxImage.Information);
-        }
-
-        private void OpenLessonsReport_Click(
-            object sender,
-            RoutedEventArgs e)
-        {
-            MessageBox.Show(
-                "Отчёт по занятиям будет подключён на следующем этапе.",
-                "Отчёты",
-                MessageBoxButton.OK,
-                MessageBoxImage.Information);
-        }
-
-        private void OpenPaymentsReport_Click(
-            object sender,
-            RoutedEventArgs e)
-        {
-            MessageBox.Show(
-                "Финансовый отчёт будет подключён на следующем этапе.",
-                "Отчёты",
-                MessageBoxButton.OK,
-                MessageBoxImage.Information);
-        }
     }
 }
  
